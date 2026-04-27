@@ -1,0 +1,185 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, rgb(82, 8, 160), rgba(112, 13, 219, 0.833));
+
+}
+
+.container {
+    background-color: #f5efef;
+    display: flex;
+    flex-direction: column;
+    width: 95vw;
+    height: 95vh;
+    border-radius: 30px;
+    color: rgb(109, 115, 115);
+    
+}
+
+nav {
+
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5efef;
+    padding: 2vh 6vw 2vh 2vw;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    /* background-color: #e63946; */
+
+}
+
+.navlist ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+#Talk {
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    padding: 1.5vh 3vw;
+    background-image: linear-gradient(to bottom, rgba(120, 21, 227, 0.886), rgba(113, 13, 219, 0.568));
+}
+
+/* 
+/------------------/----Navbar CSS Ends----\----------------------\
+ */
+
+main {
+    width: 80rem;
+
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+    padding: 5vw;
+}
+
+.left_hero {
+    flex: 1;
+
+}
+
+
+
+#greet {
+    font-size: 23px;
+    margin-bottom: -10px;
+    
+}
+
+#web {
+    color: rgb(92, 88, 96);
+    font-size: 50px;
+    margin-right: 5px;
+    font-weight: 600;
+    
+}
+
+#dev {
+    font-size: 50px;
+    color: rgba(112, 13, 219, 0.833);
+    font-weight: 600;
+}
+
+#Descrip {
+    margin-top: 20px;
+}
+
+.btn_container {
+    margin: 25px 0;
+    display: flex;
+    gap: 8px;
+    /* padding: 10px; */
+}
+
+#ltbtn {
+    padding: 8px 20px;
+    margin: 0 5px 0 0; 
+}
+
+
+
+
+.right_hero {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    
+}
+
+.Pic{
+    height: 75vh;
+    margin-bottom:25vh ;
+    border: 2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* nav {
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* nav {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
